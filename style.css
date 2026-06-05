@@ -1,0 +1,179 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Beautiful Gradient Background */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Main Container */
+.container {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    padding: 30px;
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    color: white;
+}
+
+/* Heading */
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Input Field */
+.input-section input {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+
+    transition: 0.3s;
+}
+
+/* Placeholder */
+.input-section input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Input Focus */
+.input-section input:focus {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Button */
+.input-section button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+
+    background: #ffffff;
+    color: #6a11cb;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.input-section button:hover {
+    transform: scale(1.05);
+    background: #f1f1f1;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+}
+
+/* Task Item */
+#taskList li {
+    background: rgba(255, 255, 255, 0.2);
+
+    padding: 14px 16px;
+    margin-bottom: 12px;
+
+    border-radius: 12px;.
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Delete button */
+.delete-btn {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    margin-left: auto;
+    display: block;
+}
+
+/* Hover Effect */
+#taskList li:hover {
+    transform: translateX(5px);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Completed Task */
+.done {
+    text-decoration: line-through;
+    opacity: 0.7;
+
+    background: rgba(46, 213, 115, 0.4) !important;
+}
+
+/* Done Tick Symbol */
+.done::after {
+    content: "✔";
+    position: absolute;
+    right: 15px;
+    color: #00ff88;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .container h1 {
+        font-size: 26px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+}
